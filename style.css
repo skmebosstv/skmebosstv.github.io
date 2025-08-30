@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #000000, #1a1a1a);
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 80px 20px;
+  background: url('your-background.jpg') no-repeat center center/cover;
+  color: gold;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 10px black;
+}
+
+nav {
+  background: #111;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+.btn {
+  background: gold;
+  color: black;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
